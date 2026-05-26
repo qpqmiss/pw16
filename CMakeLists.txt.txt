@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(pw16_DynamicMemory)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(pw16_exe main.cpp)
